@@ -542,9 +542,9 @@
   "ZeeCafe.in@HD": {
     "tvg_id": "ZeeCafe.in@HD",
     "playlist_name": "Zee Cafe HD (1080p)",
-    "jiotv_id": "1319",
-    "jiotv_name": "Zee Cafe HD",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCafeHD.png",
+    "jiotv_id": "1364",
+    "jiotv_name": "Zee Cafe SD",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Cafe_SD.png",
     "match_method": "exact_name",
     "verified": true
   },
@@ -884,9 +884,9 @@
   "SonySportsTen2.in@HD": {
     "tvg_id": "SonySportsTen2.in@HD",
     "playlist_name": "Sony Sports Ten 2 HD (1080p)",
-    "jiotv_id": "3510",
-    "jiotv_name": "Sony Sports Ten 1 HD STB",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonySportsTen1HDSTB.png",
+    "jiotv_id": "3512",
+    "jiotv_name": "Sony Sports Ten 3 Hindi HD STB",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonySportsTen3HinHDSTB.png",
     "match_method": "partial",
     "verified": false
   },
@@ -902,18 +902,18 @@
   "SonySportsTen5.in@HD": {
     "tvg_id": "SonySportsTen5.in@HD",
     "playlist_name": "Sony Sports Ten 5 HD (1080p)",
-    "jiotv_id": "3510",
-    "jiotv_name": "Sony Sports Ten 1 HD STB",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonySportsTen1HDSTB.png",
+    "jiotv_id": "3512",
+    "jiotv_name": "Sony Sports Ten 3 Hindi HD STB",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonySportsTen3HinHDSTB.png",
     "match_method": "partial",
     "verified": false
   },
   "StarSports1.in@HD": {
     "tvg_id": "StarSports1.in@HD",
     "playlist_name": "Star Sports 1 HD (1080p)",
-    "jiotv_id": "1998",
-    "jiotv_name": "Star Sports Khel",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/StarSportsKhel.png",
+    "jiotv_id": "1984",
+    "jiotv_name": "Star Sports 2 Hindi HD",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/StarSportsHD2Hin.png",
     "match_method": "partial",
     "verified": false
   },
@@ -1100,9 +1100,9 @@
   "AsianetSuvarnaNews.in@SD": {
     "tvg_id": "AsianetSuvarnaNews.in@SD",
     "playlist_name": "Asianet Suvarna News (1080p) [Not 24/7]",
-    "jiotv_id": "443",
-    "jiotv_name": "Asianet HD",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/AsianetHD1.png",
+    "jiotv_id": "370",
+    "jiotv_name": "Suvarna HD",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SuvarnaHD1.png",
     "match_method": "partial",
     "verified": false
   },
@@ -1289,9 +1289,9 @@
   "DDHimachalPradesh.in": {
     "tvg_id": "DDHimachalPradesh.in",
     "playlist_name": "DD Himachal Pradesh (576p)",
-    "jiotv_id": "540",
-    "jiotv_name": "DD Uttar Pradesh",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_Uttar_Pradesh.png",
+    "jiotv_id": "536",
+    "jiotv_name": "DD Madhya Pradesh",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_Madhya_Pradesh.png",
     "match_method": "word_match(67%)",
     "verified": false
   },
@@ -1472,6 +1472,15 @@
     "jiotv_id": "1697",
     "jiotv_name": "FM News",
     "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/FM_News.png",
+    "match_method": "exact_name",
+    "verified": true
+  },
+  "GlobalPunjab.in@SD": {
+    "tvg_id": "GlobalPunjab.in@SD",
+    "playlist_name": "Global Punjab (1080p)",
+    "jiotv_id": "2019",
+    "jiotv_name": "Global Punjab",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Global_Punjab.png",
     "match_method": "exact_name",
     "verified": true
   },
@@ -2441,11 +2450,11 @@
   "RealNewsKerala.in@SD": {
     "tvg_id": "RealNewsKerala.in@SD",
     "playlist_name": "Real News Kerala (1080p) [Not 24/7]",
-    "jiotv_id": "1618",
-    "jiotv_name": "Real News Kerala",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Real_News_Kerala.png",
-    "match_method": "exact_name",
-    "verified": true
+    "jiotv_id": "501",
+    "jiotv_name": "News 24",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News_24.png",
+    "match_method": "partial",
+    "verified": false
   },
   "ReporterTV.in@SD": {
     "tvg_id": "ReporterTV.in@SD",
@@ -2882,9 +2891,9 @@
   "ZeePunjabHaryanaHimachal.in@SD": {
     "tvg_id": "ZeePunjabHaryanaHimachal.in@SD",
     "playlist_name": "Zee Punjab Haryana Himachal (720p)",
-    "jiotv_id": "655",
-    "jiotv_name": "News18 Punjab Haryana Himachal",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News18PunjabHaryana.png",
+    "jiotv_id": "654",
+    "jiotv_name": "Zee Punjab Haryana HP",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeePunjabHRHP1.png",
     "match_method": "word_match(75%)",
     "verified": false
   },
@@ -3377,9 +3386,9 @@
   "NDTVIndia.in": {
     "tvg_id": "NDTVIndia.in",
     "playlist_name": "ABN TV India (540p)",
-    "jiotv_id": "235",
-    "jiotv_name": "India TV",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/IndiaTV1.png",
+    "jiotv_id": "3105",
+    "jiotv_name": "National Tv India",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/National_Tv_India.png",
     "match_method": "word_match(67%)",
     "verified": false
   },
@@ -3917,9 +3926,9 @@
   "IndiaTVAapKiAdalat.in@SD": {
     "tvg_id": "IndiaTVAapKiAdalat.in@SD",
     "playlist_name": "India TV Aap Ki Adalat (1080p) [Geo-blocked]",
-    "jiotv_id": "235",
-    "jiotv_name": "India TV",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/IndiaTV1.png",
+    "jiotv_id": "3025",
+    "jiotv_name": "India TV Aap Ki Adalat",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Aap_Ki_Adalat.png",
     "match_method": "partial",
     "verified": false
   },
@@ -4040,6 +4049,15 @@
     "match_method": "exact_name",
     "verified": true
   },
+  "AnandaBarta.in@SD": {
+    "tvg_id": "AnandaBarta.in@SD",
+    "playlist_name": "Ananda Barta (720p)",
+    "jiotv_id": "1796",
+    "jiotv_name": "Ananda Barta",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Anand_Barta.png",
+    "match_method": "exact_name",
+    "verified": true
+  },
   "KolkataTV.in@SD": {
     "tvg_id": "KolkataTV.in@SD",
     "playlist_name": "Kolkata TV (1080p)",
@@ -4106,11 +4124,11 @@
   "AryanTVNational.in": {
     "tvg_id": "AryanTVNational.in",
     "playlist_name": "Aryan TV National (576p)",
-    "jiotv_id": "3241",
-    "jiotv_name": "Nation 27",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Nation27.png",
-    "match_method": "partial",
-    "verified": false
+    "jiotv_id": "1761",
+    "jiotv_name": "Aryan TV National",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Aryan_TV_National.png",
+    "match_method": "exact_name",
+    "verified": true
   },
   "CalvaryTV.in": {
     "tvg_id": "CalvaryTV.in",
@@ -4376,18 +4394,18 @@
   "StarSports2.in@HD": {
     "tvg_id": "StarSports2.in@HD",
     "playlist_name": "Star Sports 2 HD (1080p)",
-    "jiotv_id": "1998",
-    "jiotv_name": "Star Sports Khel",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/StarSportsKhel.png",
+    "jiotv_id": "1984",
+    "jiotv_name": "Star Sports 2 Hindi HD",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/StarSportsHD2Hin.png",
     "match_method": "partial",
     "verified": false
   },
   "StarSports3.in@SD": {
     "tvg_id": "StarSports3.in@SD",
     "playlist_name": "Star Sports 3 (576p)",
-    "jiotv_id": "1998",
-    "jiotv_name": "Star Sports Khel",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/StarSportsKhel.png",
+    "jiotv_id": "1984",
+    "jiotv_name": "Star Sports 2 Hindi HD",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/StarSportsHD2Hin.png",
     "match_method": "partial",
     "verified": false
   },
@@ -5762,9 +5780,9 @@
   "Zee Punjab Haryana Himachal": {
     "tvg_id": "",
     "playlist_name": "Zee Punjab Haryana Himachal",
-    "jiotv_id": "655",
-    "jiotv_name": "News18 Punjab Haryana Himachal",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News18PunjabHaryana.png",
+    "jiotv_id": "654",
+    "jiotv_name": "Zee Punjab Haryana HP",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeePunjabHRHP1.png",
     "match_method": "word_match(75%)",
     "verified": false
   },
@@ -6068,9 +6086,9 @@
   "DDArunPrabha.in@SD": {
     "tvg_id": "DDArunPrabha.in@SD",
     "playlist_name": "DD Arun Prabha",
-    "jiotv_id": "3131",
-    "jiotv_name": "DD Swayam Prabha 36",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_36.png",
+    "jiotv_id": "3125",
+    "jiotv_name": "DD Swayam Prabha 30",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_30.png",
     "match_method": "word_match(67%)",
     "verified": false
   },
@@ -6338,144 +6356,144 @@
   "VandeGujarat16.in@SD": {
     "tvg_id": "VandeGujarat16.in@SD",
     "playlist_name": "Vande Gujarat 16 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat15.in@SD": {
     "tvg_id": "VandeGujarat15.in@SD",
     "playlist_name": "Vande Gujarat 15 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat14.in@SD": {
     "tvg_id": "VandeGujarat14.in@SD",
     "playlist_name": "Vande Gujarat 14 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat13.in@SD": {
     "tvg_id": "VandeGujarat13.in@SD",
     "playlist_name": "Vande Gujarat 13 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat12.in@SD": {
     "tvg_id": "VandeGujarat12.in@SD",
     "playlist_name": "Vande Gujarat 12 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat11.in@SD": {
     "tvg_id": "VandeGujarat11.in@SD",
     "playlist_name": "Vande Gujarat 11 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat10.in@SD": {
     "tvg_id": "VandeGujarat10.in@SD",
     "playlist_name": "Vande Gujarat 10 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat9.in@SD": {
     "tvg_id": "VandeGujarat9.in@SD",
     "playlist_name": "Vande Gujarat 9 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat8.in@SD": {
     "tvg_id": "VandeGujarat8.in@SD",
     "playlist_name": "Vande Gujarat 8 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat7.in@SD": {
     "tvg_id": "VandeGujarat7.in@SD",
     "playlist_name": "Vande Gujarat 7 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat6.in@SD": {
     "tvg_id": "VandeGujarat6.in@SD",
     "playlist_name": "Vande Gujarat 6 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat5.in@SD": {
     "tvg_id": "VandeGujarat5.in@SD",
     "playlist_name": "Vande Gujarat 5 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat3.in@SD": {
     "tvg_id": "VandeGujarat3.in@SD",
     "playlist_name": "Vande Gujarat 3 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat4.in@SD": {
     "tvg_id": "VandeGujarat4.in@SD",
     "playlist_name": "Vande Gujarat 4 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat2.in@SD": {
     "tvg_id": "VandeGujarat2.in@SD",
     "playlist_name": "Vande Gujarat 2 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
   "VandeGujarat1.in@SD": {
     "tvg_id": "VandeGujarat1.in@SD",
     "playlist_name": "Vande Gujarat 1 (576p)",
-    "jiotv_id": "1069",
-    "jiotv_name": "Vande Gujarat 1",
-    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",
+    "jiotv_id": "1071",
+    "jiotv_name": "Vande Gujarat 4",
+    "jiotv_icon": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",
     "match_method": "exact_name",
     "verified": true
   },
